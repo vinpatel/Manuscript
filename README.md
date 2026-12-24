@@ -10,7 +10,6 @@
 [![GitHub Stars](https://img.shields.io/github/stars/vinpatel/manuscript?style=for-the-badge&logo=github&color=FFD700)](https://github.com/vinpatel/manuscript/stargazers)
 [![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](LICENSE)
 [![Go Version](https://img.shields.io/badge/Go-1.21+-00ADD8?style=for-the-badge&logo=go)](https://go.dev)
-[![Docker Pulls](https://img.shields.io/docker/pulls/manuscript/manuscript?style=for-the-badge&logo=docker)](https://hub.docker.com/r/manuscript/manuscript)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=for-the-badge)](CONTRIBUTING.md)
 
 <br />
